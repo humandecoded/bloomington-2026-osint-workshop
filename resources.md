@@ -14,6 +14,8 @@ https://whatsmyname.app
 
 https://epieos.com
 
+Additional resource: [UserSearch](https://usersearch.com/) supports username, email and phone research across public and premium data in one platform. Some username searches need no account; full access requires an account, and premium data is paid.
+
 
 ## Corporate Records
 Depending on the state, business records and filings may give different amounts of information. These records could give you insight into who is involved with a given company or insights into their officers. 
